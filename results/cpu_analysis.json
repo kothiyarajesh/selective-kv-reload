@@ -1,0 +1,283 @@
+{
+  "q35_B64m4k8W256a1u_failures": {
+    "total": 57,
+    "by_cat": {
+      "NM": 11,
+      "DS": 39,
+      "OV": 4,
+      "FV": 2,
+      "OM": 1
+    },
+    "ds_same": 10,
+    "ds_cross": 29,
+    "by_type": {
+      "D": {
+        "DS": 12,
+        "NM": 1
+      },
+      "F": {
+        "DS": 1,
+        "OM": 1
+      },
+      "I": {
+        "DS": 13,
+        "OV": 4,
+        "FV": 1
+      },
+      "M": {
+        "DS": 9,
+        "NM": 5
+      },
+      "S": {
+        "NM": 5,
+        "FV": 1,
+        "DS": 4
+      }
+    }
+  },
+  "all_questions_lexical_recall": {
+    "4": {
+      "n": 812,
+      "mean_block_recall": 0.759,
+      "all_gold_found_rate": 0.5456,
+      "by_type": {
+        "D": {
+          "n": 204,
+          "mean_recall": 0.8211,
+          "all_found": 0.7157
+        },
+        "F": {
+          "n": 38,
+          "mean_recall": 0.5122,
+          "all_found": 0.0
+        },
+        "I": {
+          "n": 204,
+          "mean_recall": 0.4575,
+          "all_found": 0.0392
+        },
+        "M": {
+          "n": 122,
+          "mean_recall": 0.8485,
+          "all_found": 0.5492
+        },
+        "S": {
+          "n": 244,
+          "mean_recall": 0.9529,
+          "all_found": 0.9098
+        }
+      }
+    },
+    "8": {
+      "n": 812,
+      "mean_block_recall": 0.8095,
+      "all_gold_found_rate": 0.6071,
+      "by_type": {
+        "D": {
+          "n": 204,
+          "mean_recall": 0.826,
+          "all_found": 0.7206
+        },
+        "F": {
+          "n": 38,
+          "mean_recall": 0.8197,
+          "all_found": 0.2895
+        },
+        "I": {
+          "n": 204,
+          "mean_recall": 0.5315,
+          "all_found": 0.1078
+        },
+        "M": {
+          "n": 122,
+          "mean_recall": 0.8995,
+          "all_found": 0.6393
+        },
+        "S": {
+          "n": 244,
+          "mean_recall": 0.9816,
+          "all_found": 0.9631
+        }
+      }
+    },
+    "16": {
+      "n": 812,
+      "mean_block_recall": 0.8621,
+      "all_gold_found_rate": 0.7217,
+      "by_type": {
+        "D": {
+          "n": 204,
+          "mean_recall": 0.8627,
+          "all_found": 0.7843
+        },
+        "F": {
+          "n": 38,
+          "mean_recall": 0.9424,
+          "all_found": 0.6579
+        },
+        "I": {
+          "n": 204,
+          "mean_recall": 0.6275,
+          "all_found": 0.2598
+        },
+        "M": {
+          "n": 122,
+          "mean_recall": 0.977,
+          "all_found": 0.9016
+        },
+        "S": {
+          "n": 244,
+          "mean_recall": 0.9877,
+          "all_found": 0.9754
+        }
+      }
+    },
+    "32": {
+      "n": 812,
+      "mean_block_recall": 0.9104,
+      "all_gold_found_rate": 0.8177,
+      "by_type": {
+        "D": {
+          "n": 204,
+          "mean_recall": 0.9828,
+          "all_found": 0.9657
+        },
+        "F": {
+          "n": 38,
+          "mean_recall": 0.9921,
+          "all_found": 0.9211
+        },
+        "I": {
+          "n": 204,
+          "mean_recall": 0.6642,
+          "all_found": 0.3333
+        },
+        "M": {
+          "n": 122,
+          "mean_recall": 0.9963,
+          "all_found": 0.9836
+        },
+        "S": {
+          "n": 244,
+          "mean_recall": 1.0,
+          "all_found": 1.0
+        }
+      }
+    }
+  },
+  "q35_failure_cases_block_recall": {
+    "4": {
+      "q_only": {
+        "n": 57,
+        "mean_recall": 0.725,
+        "all_gold_found": 26,
+        "all_gold_found_rate": 0.4561,
+        "by_cat": {
+          "DS": "15/39",
+          "FV": "1/2",
+          "NM": "10/11",
+          "OM": "0/1",
+          "OV": "0/4"
+        }
+      },
+      "q_plus_pass1_draft": {
+        "n": 57,
+        "mean_recall": 0.7265,
+        "all_gold_found": 26,
+        "all_gold_found_rate": 0.4561,
+        "by_cat": {
+          "DS": "15/39",
+          "FV": "1/2",
+          "NM": "10/11",
+          "OM": "0/1",
+          "OV": "0/4"
+        }
+      }
+    },
+    "8": {
+      "q_only": {
+        "n": 57,
+        "mean_recall": 0.7804,
+        "all_gold_found": 30,
+        "all_gold_found_rate": 0.5263,
+        "by_cat": {
+          "DS": "18/39",
+          "FV": "1/2",
+          "NM": "11/11",
+          "OM": "0/1",
+          "OV": "0/4"
+        }
+      },
+      "q_plus_pass1_draft": {
+        "n": 57,
+        "mean_recall": 0.8076,
+        "all_gold_found": 33,
+        "all_gold_found_rate": 0.5789,
+        "by_cat": {
+          "DS": "21/39",
+          "FV": "1/2",
+          "NM": "11/11",
+          "OM": "0/1",
+          "OV": "0/4"
+        }
+      }
+    },
+    "16": {
+      "q_only": {
+        "n": 57,
+        "mean_recall": 0.8222,
+        "all_gold_found": 35,
+        "all_gold_found_rate": 0.614,
+        "by_cat": {
+          "DS": "23/39",
+          "FV": "1/2",
+          "NM": "11/11",
+          "OM": "0/1",
+          "OV": "0/4"
+        }
+      },
+      "q_plus_pass1_draft": {
+        "n": 57,
+        "mean_recall": 0.8895,
+        "all_gold_found": 42,
+        "all_gold_found_rate": 0.7368,
+        "by_cat": {
+          "DS": "29/39",
+          "FV": "2/2",
+          "NM": "11/11",
+          "OM": "0/1",
+          "OV": "0/4"
+        }
+      }
+    },
+    "32": {
+      "q_only": {
+        "n": 57,
+        "mean_recall": 0.8801,
+        "all_gold_found": 44,
+        "all_gold_found_rate": 0.7719,
+        "by_cat": {
+          "DS": "31/39",
+          "FV": "1/2",
+          "NM": "11/11",
+          "OM": "1/1",
+          "OV": "0/4"
+        }
+      },
+      "q_plus_pass1_draft": {
+        "n": 57,
+        "mean_recall": 0.9591,
+        "all_gold_found": 52,
+        "all_gold_found_rate": 0.9123,
+        "by_cat": {
+          "DS": "36/39",
+          "FV": "2/2",
+          "NM": "11/11",
+          "OM": "1/1",
+          "OV": "2/4"
+        }
+      }
+    }
+  },
+  "gold_force_source": "exact-recall-kv/results/score/gold_force/step0_classifier.md"
+}

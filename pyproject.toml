@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "selective-kv-reload"
+version = "0.1.0"
+description = "Two-step selective full-precision KV block reload and silent-error detection for compressed long-context LLMs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = [
+    "torch>=2.2.0",
+    "transformers>=5.0.0",
+    "numpy>=1.24.0",
+    "accelerate>=0.30.0",
+    "huggingface-hub>=0.24.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.setuptools.packages.find]
+include = ["selective_kv_reload*"]
+
+[tool.pytest.ini_options]
+addopts = "-v --tb=short"
+pythonpath = ["."]
